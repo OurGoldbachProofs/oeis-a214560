@@ -1,0 +1,1640 @@
+{
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_MonomialCosts": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials",
+    "Mathlib.RingTheory.Finiteness.Subalgebra"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials": [
+    "Mathlib.Algebra.Algebra.Operations",
+    "Mathlib.Algebra.MvPolynomial.Basic",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ChartModels": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ImplicitCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_JacobianPolynomial",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_MonomialCosts",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ElementaryMatrices"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ElementaryMatrices": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ImplicitCriterion"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ImplicitCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.LinearAlgebra.Matrix.Transvection"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_JacobianPolynomial": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaJacobianDetDegree.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaClearedJacobianDegree.Jacobian_ClearedDegree": [
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Data.Finsupp.Weight"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaJacobianDetDegree.Geometry_Jacobian_IntegerCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaClearedJacobianDegree.Jacobian_ClearedDegree",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_Adelic_Basic": [
+    "Mathlib.Algebra.Algebra.Hom.Rat",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Basic": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Logs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs": [
+    "Mathlib.NumberTheory.Height.NumberField"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Degree": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Logs": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Degree",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_Adelic_Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Arith_AlgHeight_Operations": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Core": [
+    "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+    "Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Core",
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Geometry_Ultrafield_Basic": [
+    "Mathlib.Order.Filter.Germ.Basic",
+    "Mathlib.Order.Filter.Ultrafilter.Defs",
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.RingTheory.Congruence.Hom",
+    "Mathlib.Algebra.Field.IsField"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Geometry_Ultrafield_BoundedHeight": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Geometry_Ultrafield_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Arith_AlgHeight_Operations"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation": [
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
+    "Mathlib.RingTheory.Algebraic.Defs",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.Algebra.TrivSqZeroExt.Ideal",
+    "Mathlib.RingTheory.Smooth.Field"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian": [
+    "Mathlib",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_ArithmeticLimit_Jacobian",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_TruncatedCosts",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerBound"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_EquivariantDerivation": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part105Square",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_Witness",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation",
+    "Mathlib.RingTheory.AlgebraicIndependent.Transcendental"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_Interpolation": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_EquivariantDerivation",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Fields_Automorphism",
+    "Mathlib.Algebra.AlgebraicCard",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Groups_MatrixField",
+    "Mathlib.LinearAlgebra.Vandermonde"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_Witness": [
+    "Mathlib.Algebra.Algebra.Rat",
+    "Mathlib.Basic.Complex.Basic",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
+    "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Fields_Automorphism": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Core",
+    "Mathlib.RingTheory.AlgebraicIndependent.Adjoin"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Groups_MatrixField": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_ArithmeticLimit_Jacobian": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_LogarithmicJacobian",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Density",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Construction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_AuxiliaryCoordinates": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_ChartBounds",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Arith_AlgHeight_Int",
+    "Mathlib.Algebra.AlgebraicCard"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_ChartBounds": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_LogarithmicJacobian",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Arith_AlgHeight_Operations",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaSeparatedJacobianFromJointRadical.ABC_HeightBounds"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_IntegralBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_ChartBounds",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Transcendence_Exponential_Displacement_Interpolation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_LogarithmicJacobian": [
+    "Mathlib.Order.Filter.FilterProduct",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_TruncatedCosts": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_LogarithmicJacobian",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_IntegralBound",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian.Vojta_Geometry_Boundary_AuxiliaryCoordinates",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaConstantJetEncoding.Transcendence_Arith_AlgHeight_Int": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_AmbientBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_JacobianPolynomial",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_WittRetraction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_DigitScales": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part016Sum"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ExceptionalPolynomial": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part059Main",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Rational_Evaluation",
+    "Mathlib.RingTheory.MvPolynomial.Localization"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_FiniteObstruction": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_DigitScales",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_PowerSplitting",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part099ProbesMain",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part113FiniteObstruction",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_LongJets",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_ImplicitCoordinates",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_RationalChart",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionBound",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_AmbientBound"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaJacobianDetDegree.Geometry_Jacobian_IntegerCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerProbes": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_DigitScales",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionCriterion",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_FiniteObstruction",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ExceptionalPolynomial",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerProbes",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Rational_SignedDigits",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionCriterion": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_PowerSplitting": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerProbes",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Split_DisplacementEncoding",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_WittRetraction": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Mathlib.Algebra.Order.Floor.Semiring",
+    "Mathlib.Data.ZMod.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Mathlib.RingTheory.Ideal.Quotient.Operations"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.PolyAction_Span": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Mathlib.SetTheory.Cardinal.Finite",
+    "Mathlib.LinearAlgebra.Basis.Defs",
+    "Mathlib.Combinatorics.Nullstellensatz",
+    "Mathlib.LinearAlgebra.Matrix.Dual",
+    "Mathlib.LinearAlgebra.Dual.Lemmas"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Rational_Evaluation": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.PolyAction_Span",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Rational_SignedDigits": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part099ProbesMain"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Split_DisplacementEncoding": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Mathlib.RingTheory.Congruence.Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic": [
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.RingTheory.Valuation.ValuationSubring"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_BoxComparison": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_MonomialCosts",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_CoefficientSpaces": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_Deviation": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials",
+    "Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_DimensionEstimate": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_UniformConcentration",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_Deviation",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_BoxComparison",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_CoefficientSpaces",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_ExponentialMoment": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_Deviation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_LongJets": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_UniformConcentration",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_SimplexConcentration",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_DimensionEstimate"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_SimplexConcentration": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_Deviation",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_ExponentialMoment",
+    "Mathlib.Analysis.PSeries",
+    "Mathlib.Analysis.Convex.SpecificFunctions.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_UniformConcentration": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_TypicalMonomials",
+    "Mathlib.LinearAlgebra.Dimension.Finrank"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittDifferential": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Mathlib.Algebra.MvPolynomial.PDeriv"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_Filtration": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittDifferential"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_ImplicitCoordinates": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ImplicitCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_UnipotentSubstitution",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_SlotEnergy"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_RationalChart": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_UniversalIdentity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_SlotEnergy": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_Filtration",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittDifferential"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_UnipotentSubstitution": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_Filtration",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ImplicitCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_JetCounting_MonomialCosts"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_UniversalIdentity": [
+    "Conjectures.EmberEdisonNumberTheory.OaiEffectiveVojtaChartCommonGenerators.Vojta_Geometry_WittTransition_ChartModels",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_JacobianEnvelope": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_JacobianControl",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Deep_Gauss_Core",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_UnitCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_TangentMetric": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_JacobianEnvelope",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Algebraicity",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_TangentSlopeBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_TangentSlopeCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Algebraicity",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_TangentMetric",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Arith_Gauge_Pivot",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Basic": [
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Permutation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Bruhat": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Unitriangular"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Unitriangular": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Basic",
+    "Mathlib.LinearAlgebra.Matrix.Block"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Arith_AlgHeight_Int": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Arith_Gauge_Pivot": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part067Exact"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Deep_Gauss_Core": [
+    "Mathlib.RingTheory.Polynomial.GaussNorm",
+    "Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "Mathlib.Analysis.Normed.Field.Ultra",
+    "Mathlib.RingTheory.Valuation.ExtendToLocalization",
+    "Mathlib.Analysis.Normed.Ring.Lemmas"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Fields_Disjoint": [
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler",
+    "Mathlib.FieldTheory.LinearDisjoint",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Shared_TensorPower": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part030Tensor"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_JacobianControl",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Geometry_Ultrafield_Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Defs"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Construction": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Density",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Places",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Density": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Places": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_ArithmeticLimit_Basic",
+    "Mathlib.Topology.Compactification.StoneCech",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.WeakLimit"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Algebraicity": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_AdelicMetric",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.RingTheory.Derivation.Lie"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_AlgebraicityCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Wronskian",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_UnitBall",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Shared_FieldDerivation",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Fields_Disjoint"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_MultilinearTarget": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_MultilinearForms",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Wronskian"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_SlopeTransfer": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_AlgebraicityCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_MultilinearTarget",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_PositivePart"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_UnitBall": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Algebraicity"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_Wronskian": [
+    "Mathlib.FieldTheory.IntermediateField.Basic",
+    "Mathlib.RingTheory.Derivation.Lie",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+    "Mathlib.LinearAlgebra.Dual.Lemmas"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_LeviInvariant": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_OptimalWeight",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_Separation",
+    "Mathlib.Algebra.Group.Pi.Units"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_Matrices": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorInvariants",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Bruhat"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_OptimalWeight": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_StatePolytope",
+    "Mathlib.Data.Fin.Tuple.Sort",
+    "Mathlib.RingTheory.Trace.Basic",
+    "Mathlib.RingTheory.Jacobson.Ring",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.GeneralLinear_Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_Separation": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorCoordinates",
+    "Mathlib.RingTheory.Valuation.LocalSubring",
+    "Mathlib.LinearAlgebra.BilinearForm.Orthogonal"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_StatePolytope": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorCoordinates",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.InnerProductSpace.Projection.Minimal",
+    "Mathlib.Analysis.Convex.Topology"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorCertificate": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorInvariants",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_LeviInvariant",
+    "Mathlib.Algebra.MvPolynomial.Funext"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorCoordinates": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_Matrices",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Transcendence_Shared_TensorPower"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorInvariants": [
+    "Mathlib.RingTheory.Valuation.ValuationSubring",
+    "Mathlib.LinearAlgebra.Determinant",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Basic.Real.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_AdelicMetric": [
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.LinearAlgebra.Determinant"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_QuotientSeminorm"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Determinant": [
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_AdelicMetric",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_JacobianControl": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_AdelicMetric",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic",
+    "Mathlib.RingTheory.AlgebraicIndependent.Basic",
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_MultilinearForms": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_AdelicMetric"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_PositivePart": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_QuotientSeminorm": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part067Exact",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Determinant"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_TangentSlopeCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_JacobianControl"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_TensorSlopeBound": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_MultilinearForms",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorInvariants",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.WeakLimit": [
+    "Mathlib.MeasureTheory.Measure.Support",
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+    "Mathlib.Topology.ContinuousMap.Algebra",
+    "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+    "Mathlib.Analysis.Convex.Cone.Extension",
+    "Mathlib.Topology.UrysohnsLemma"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaSeparatedJacobianFromJointRadical.ABC_HeightBounds": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcAffineNormalization.Arith_AlgHeight_Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Deep_RZ_Basic": [
+    "Mathlib.RingTheory.Valuation.ValuationSubring",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geo_Spectral_Basic",
+    "Mathlib.RingTheory.Valuation.LocalSubring"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geo_Spectral_Basic": [
+    "Mathlib.Topology.Spectral.Basic",
+    "Mathlib.Topology.Spectral.ConstructibleTopology"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_Elimination": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_FieldTower",
+    "Mathlib.FieldTheory.IsAlgClosed.Basic",
+    "Mathlib.Algebra.BigOperators.Field"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_FieldTower": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_Isometry": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_Elimination",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_UnitCriterion",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Deep_RZ_Basic",
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic"
+  ],
+  "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_UnitCriterion": [
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaLogarithmicDifferentialLaws.Geometry_LogDifferential_Basic",
+    "Mathlib.Algebra.Category.Grp.Injective"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers": [
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Division",
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Ring.TransferInstance",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.RingTheory.MvPolynomial.Basic",
+    "Mathlib.RingTheory.WittVector.Teichmuller",
+    "Mathlib.RingTheory.WittVector.Truncated"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity": [
+    "Mathlib.Analysis.Normed.Field.Instances",
+    "Mathlib.Analysis.Normed.Field.WithAbs",
+    "Mathlib.Analysis.Normed.Module.Completion",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.NumberTheory.NumberField.Completion.FinitePlace",
+    "Mathlib.NumberTheory.NumberField.Completion.InfinitePlace",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification",
+    "Mathlib.RingTheory.Ideal.Int",
+    "Mathlib.RingTheory.RamificationInertia.Inertia",
+    "Mathlib.RingTheory.RamificationInertia.Ramification",
+    "Mathlib.RingTheory.Valuation.Integral",
+    "Mathlib.Topology.Algebra.Group.Units"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords": [
+    "Mathlib.Algebra.MvPolynomial.Basic",
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Degrees",
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Data.Finsupp.Multiset",
+    "Mathlib.Data.Finsupp.Option",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.Data.Nat.Choose.Bounds",
+    "Mathlib.Data.Sym.Card"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Data.Matrix.ColumnRowPartitioned",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part004UnitriangularGrowth": [
+    "Mathlib.Analysis.Normed.Ring.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.RingTheory.Nilpotent.Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice": [
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.Ring.Defs",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.SpecialFunctions.Log.Base",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Fintype.Prod"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part006Separation": [
+    "Mathlib.Order.Zorn",
+    "Mathlib.Topology.Algebra.Ring.Real"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part007Sector": [
+    "Mathlib.Algebra.Order.Algebra",
+    "Mathlib.Analysis.Convex.Topology",
+    "Mathlib.Analysis.Normed.Group.Basic",
+    "Mathlib.Analysis.Normed.Module.Basic",
+    "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+    "Mathlib.Data.EReal.Operations",
+    "Mathlib.Topology.Algebra.InfiniteSum.Order",
+    "Mathlib.Topology.MetricSpace.Bounded"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part008Basic": [
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Topology.Algebra.Order.Field",
+    "Mathlib.Topology.MetricSpace.Isometry",
+    "Mathlib.Topology.MetricSpace.Lipschitz",
+    "Mathlib.Topology.UnitInterval"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit": [
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Field.Rat",
+    "Mathlib.Algebra.Module.LinearMap.Defs",
+    "Mathlib.Algebra.Module.Pi",
+    "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Ring.Fin",
+    "Mathlib.Basic.Finite.Sigma",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fintype.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Multiset.Fintype",
+    "Mathlib.Order.Filter.AtTopBot.Defs",
+    "Mathlib.SetTheory.Cardinal.NatCard"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic": [
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Basic.Finite.Prod",
+    "Mathlib.Basic.Finite.Sigma",
+    "Mathlib.Basic.Finite.Sum",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Data.Int.Bitwise",
+    "Mathlib.Data.Nat.Log",
+    "Mathlib.SetTheory.Cardinal.NatCard"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part011Batcher": [
+    "Mathlib.Algebra.BigOperators.Intervals",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.List.OfFn",
+    "Mathlib.Data.Nat.Basic",
+    "Mathlib.Data.Nat.Bitwise",
+    "Mathlib.Order.BooleanAlgebra.Basic",
+    "Mathlib.Order.MinMax"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part012Fermion": [
+    "Mathlib.Algebra.Polynomial.Laurent",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Nat.Choose.Vandermonde",
+    "Mathlib.Data.Set.PowersetCard",
+    "Mathlib.LinearAlgebra.Matrix.Block",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant": [
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice": [
+    "Mathlib.Algebra.Module.ZLattice.Covolume",
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Order.Floor.Semifield",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.LinearAlgebra.Determinant",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.TensorProduct.Basic",
+    "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part016Sum": [
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Analysis.Normed.Unbundled.RingSeminorm",
+    "Mathlib.Data.Finsupp.Weight",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part017Coords": [
+    "Mathlib.Data.Nat.Choose.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.RingTheory.PowerSeries.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part018Tile": [
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.Tactic.DeriveFintype",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part004UnitriangularGrowth"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs": [
+    "Mathlib.Algebra.BigOperators.Expect",
+    "Mathlib.Algebra.MvPolynomial.Degrees",
+    "Mathlib.Algebra.Order.BigOperators.Expect",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+    "Mathlib.NumberTheory.Padics.Complex",
+    "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+    "Mathlib.Tactic.DeriveFintype",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Basic.Finite.Prod",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Set.Finite.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part021Kirsz": [
+    "Mathlib.Analysis.Calculus.Deriv.Slope",
+    "Mathlib.Analysis.Calculus.FDeriv.Norm",
+    "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+    "Mathlib.Analysis.Calculus.Rademacher",
+    "Mathlib.Analysis.Convex.Combination",
+    "Mathlib.Analysis.Convex.Mul",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.InnerProductSpace.OfNorm",
+    "Mathlib.Analysis.LocallyConvex.Separation",
+    "Mathlib.Analysis.Normed.Affine.AddTorsor",
+    "Mathlib.Analysis.Normed.Module.Convex",
+    "Mathlib.Analysis.Normed.Module.DoubleDual",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.Tactic.Linarith",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part007Sector"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part022Displacement": [
+    "Mathlib.Algebra.Order.BigOperators.Expect",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part008Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part024DSLLift": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part025Wick": [
+    "Mathlib.Tactic.LinearCombination",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part012Fermion"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part026Energy": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Base",
+    "Mathlib.Analysis.SpecialFunctions.Log.Summable",
+    "Mathlib.Analysis.SumIntegralComparisons",
+    "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part012Fermion"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand": [
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.RingTheory.Nilpotent.Basic",
+    "Mathlib.RingTheory.WittVector.Identities",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part028Basic": [
+    "Mathlib.Algebra.Order.Ring.IsNonarchimedean",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Matrix.Basic",
+    "Mathlib.FieldTheory.Finite.GaloisField",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.LinearAlgebra.Matrix.Transvection",
+    "Mathlib.NumberTheory.LegendreSymbol.AddCharacter",
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part030Tensor": [
+    "Mathlib.Algebra.Group.Pi.Units",
+    "Mathlib.Analysis.Normed.Group.Ultra",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.LinearAlgebra.PiTensorProduct.Basis",
+    "Mathlib.LinearAlgebra.TensorProduct.Matrix",
+    "Mathlib.RingTheory.Flat.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part017Coords"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry": [
+    "Mathlib.MeasureTheory.Integral.Gamma",
+    "Mathlib.Probability.Distributions.Gaussian.Real",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget": [
+    "Mathlib.Algebra.FiniteSupport.Basic",
+    "Mathlib.NumberTheory.ClassNumber.AdmissibleAbs",
+    "Mathlib.NumberTheory.ClassNumber.Finite",
+    "Mathlib.NumberTheory.Height.NumberField",
+    "Mathlib.NumberTheory.NumberField.ProductFormula",
+    "Mathlib.NumberTheory.Padics.Complex",
+    "Mathlib.NumberTheory.Padics.ProperSpace",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part034Simulation": [
+    "Mathlib.Analysis.Complex.Basic",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.NumberTheory.Zsqrtd.GaussianInt",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part035Cost": [
+    "Mathlib.Algebra.Ring.Subring.Basic",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec": [
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Ring.Nat",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Nat.Log",
+    "Mathlib.Tactic.Linarith",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part037GrammarZipper": [
+    "Mathlib.Data.Set.Finite.Range",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part038PatchPolygon": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Basic.Finite.Sum",
+    "Mathlib.Combinatorics.Additive.Dissociation",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part039Extraction": [
+    "Mathlib.Data.List.InsertIdx",
+    "Mathlib.Order.Filter.Finite",
+    "Mathlib.RingTheory.PowerSeries.WellKnown",
+    "Mathlib.Tactic.LinearCombination",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part025Wick"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part016Sum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse": [
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Algebra.MvPolynomial.NoZeroDivisors",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Finsupp.Weight",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage": [
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.Polynomial.FieldDivision",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.RingTheory.Polynomial.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement": [
+    "Mathlib.Topology.Order.WithTop",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws": [
+    "Mathlib.LinearAlgebra.Matrix.AbsoluteValue",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part028Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part047RelativeLemmas": [
+    "Mathlib.RingTheory.DedekindDomain.Different",
+    "Mathlib.RingTheory.DedekindDomain.Factorization",
+    "Mathlib.RingTheory.FractionalIdeal.Norm",
+    "Mathlib.RingTheory.Norm.Transitivity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part048Width": [
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.Algebra.MvPolynomial.Polynomial",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.Pi",
+    "Mathlib.RingTheory.Nullstellensatz",
+    "Mathlib.Topology.Algebra.MvPolynomial",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator": [
+    "Mathlib.Analysis.CStarAlgebra.Matrix",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part050Laws": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part006Separation",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part034Simulation"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part051DiskRouting": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.Linarith",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part053Jobs": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Finprod",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Basic.Finite.Sigma",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fin.Tuple.Sort",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.SetTheory.Cardinal.Finite",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part054DSLGrid": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Tactic.FinCases",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part023DiskWindow",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part055SeparatorTree": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Data.Finset.Max",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part056GrammarReset": [
+    "Mathlib.Data.Int.Interval",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part037GrammarZipper"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part057PatchFinish": [
+    "Mathlib.Order.Filter.AtTopBot.Archimedean",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part038PatchPolygon"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part058Crossing": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part026Energy",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part039Extraction"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part059Main": [
+    "Mathlib.Algebra.CharP.Defs",
+    "Mathlib.Algebra.Group.ForwardDiff",
+    "Mathlib.Algebra.MvPolynomial.PDeriv",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Data.Nat.Choose.Dvd",
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.LinearAlgebra.Matrix.Adjugate",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+    "Mathlib.LinearAlgebra.Matrix.Trace",
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Mathlib.RingTheory.Derivation.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part060RetractionDigit": [
+    "Mathlib.Algebra.CharP.Defs",
+    "Mathlib.Algebra.CharP.Frobenius",
+    "Mathlib.Algebra.MvPolynomial.CommRing",
+    "Mathlib.Algebra.MvPolynomial.Expand",
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Data.Nat.Choose.Lucas",
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+    "Mathlib.LinearAlgebra.PerfectPairing.Basic",
+    "Mathlib.RingTheory.MvPolynomial.Basic",
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part061Transfer": [
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.MvPolynomial.Equiv",
+    "Mathlib.Algebra.MvPolynomial.Rename",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.RingTheory.MvPolynomial.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part030Tensor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part062Shuttle": [
+    "Mathlib.Logic.Equiv.Fintype",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part030Tensor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part064API": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part035Cost",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part065Convex": [
+    "Mathlib.Algebra.Order.AbsoluteValue.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Data.Matrix.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part066Count": [
+    "Mathlib.Analysis.Matrix.Normed",
+    "Mathlib.Analysis.Normed.Group.Constructions",
+    "Mathlib.Analysis.Normed.Group.Real",
+    "Mathlib.LinearAlgebra.FreeModule.ModN",
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+    "Mathlib.Topology.Instances.Matrix",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part067Exact": [
+    "Mathlib.Algebra.Exact.Basic",
+    "Mathlib.LinearAlgebra.TensorProduct.Basis",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part028Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part068AmplifyPrice": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part048Width"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part069Sectors": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic": [
+    "Mathlib.Algebra.Field.Basic",
+    "Mathlib.Algebra.Group.Pointwise.Set.BigOperators",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.NumberTheory.NumberField.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Tactic.NormNum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part011Batcher",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part053Jobs"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part073SeparatorConstruction": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part055SeparatorTree"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part074GrammarExpand": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part056GrammarReset"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part075Target": [
+    "Mathlib.Algebra.CharP.Invertible",
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Algebra.Ring.Divisibility.Lemmas",
+    "Mathlib.Data.Finsupp.Weight",
+    "Mathlib.Dynamics.Newton",
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.RingTheory.Localization.FractionRing",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part013Pull",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part014Determinant",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part027Expand",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part041TranslateBounds",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part059Main"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part076Linear": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+    "Mathlib.Algebra.BigOperators.GroupWithZero.Action",
+    "Mathlib.Algebra.BigOperators.Pi",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.Module.LinearMap.Rat",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Data.Fintype.Powerset",
+    "Mathlib.Data.Fintype.Prod",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Mathlib.RingTheory.Ideal.Basic",
+    "Mathlib.RingTheory.Localization.Integer",
+    "Mathlib.RingTheory.Localization.Rat",
+    "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+    "Mathlib.RingTheory.MvPolynomial.Localization",
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Positivity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part060RetractionDigit"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part077Main": [
+    "Mathlib.Algebra.Polynomial.Expand",
+    "Mathlib.Algebra.Polynomial.Taylor",
+    "Mathlib.Analysis.Complex.Exponential",
+    "Mathlib.Analysis.SpecificLimits.Basic",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part004UnitriangularGrowth",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part061Transfer"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part078BoxMain": [
+    "Mathlib.Algebra.Group.Pointwise.Set.Basic",
+    "Mathlib.Algebra.Group.Pointwise.Set.ListOfFn",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Tactic.GCongr",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part004UnitriangularGrowth",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part018Tile",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part062Shuttle"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part079StackBoundApply": [
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part030Tensor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part062Shuttle",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part065Convex"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part080Minkowski": [
+    "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part047RelativeLemmas",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part066Count",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part067Exact"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part081Upgrade": [
+    "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part048Width",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part068AmplifyPrice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part082Final": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part048Width",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part068AmplifyPrice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part083Crossing": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part050Laws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part068AmplifyPrice"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part084Duality": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part085Powers": [
+    "Mathlib.Analysis.InnerProductSpace.Basic",
+    "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part086Amplification": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part008Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part021Kirsz",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part022Displacement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part069Sectors",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent": [
+    "Mathlib.Analysis.Complex.IsIntegral",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part047RelativeLemmas",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus": [
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part089GrammarStep": [
+    "Mathlib.Order.Filter.AtTopBot.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part074GrammarExpand"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part090Split": [
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+    "Mathlib.Combinatorics.Pigeonhole",
+    "Mathlib.Data.Fintype.Option",
+    "Mathlib.Data.Fintype.Sigma",
+    "Mathlib.Data.Matrix.Basic",
+    "Mathlib.Data.Nat.PrimeFin",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.Tactic.FinCases",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part000AxisPowers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part016Sum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part075Target"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part091RetractionTriangular": [
+    "Mathlib.Algebra.MvPolynomial.Supported",
+    "Mathlib.RingTheory.MvPolynomial.Expand",
+    "Mathlib.RingTheory.TensorProduct.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part060RetractionDigit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part076Linear"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part092ExpansionMain": [
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Tactic.GCongr",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part062Shuttle",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part078BoxMain"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part093Menu": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part006Separation",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part084Duality"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part094Admissible": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Group.Pointwise.Bounds",
+    "Mathlib.Data.Fintype.BigOperators",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part035Cost",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part064API",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part070Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part095HostCargo": [
+    "Mathlib.Order.Prod.Lex.Basic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part096PhaseA": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part096PhaseABase1"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part096PhaseABase1": [
+    "Mathlib.Tactic.NormNum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part009GrammarKnit",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part053Jobs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part054DSLGrid",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part097PhaseBRows": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part097PhaseBRowsBase1"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part097PhaseBRowsBase1": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Order.Hom.Set",
+    "Mathlib.Tactic.NormNum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part024DSLLift",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part053Jobs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part054DSLGrid",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part098SeparatorNumeric": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part010DSLLogic",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part073SeparatorConstruction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part099ProbesMain": [
+    "Mathlib.Algebra.BigOperators.Field",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Tactic.LinearCombination",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part002Coords",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part016Sum",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part042JetInverse",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part090Split"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part100Reduction": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part029SlotDefs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part043Slot",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part062Shuttle",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part076Linear",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part077Main",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part078BoxMain",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part091RetractionTriangular",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part092ExpansionMain"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part101Mask": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part085Powers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part093Menu"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part102Existence": [
+    "Mathlib.Algebra.Order.Monoid.TypeTags",
+    "Mathlib.Algebra.Order.Pi",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Data.Fintype.Option",
+    "Mathlib.GroupTheory.Finiteness",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part033Sums",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part049Operator",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part050Laws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part069Sectors",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part084Duality",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part085Powers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part086Amplification",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part093Menu"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulate": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulateBase2"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulateBase1": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part024DSLLift",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part053Jobs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part095HostCargo",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part096PhaseA"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulateBase2": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulateBase1"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part105Square": [
+    "Mathlib.Analysis.Complex.Polynomial.Basic",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.FieldTheory.AlgebraicClosure",
+    "Mathlib.NumberTheory.NumberField.House",
+    "Mathlib.NumberTheory.Zsqrtd.GaussianInt",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part048Width",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part068AmplifyPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part086Amplification",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part101Mask"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part106Obstruction": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part047RelativeLemmas",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part080Minkowski",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part081Upgrade",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part102Existence"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part107Transference": [
+    "Mathlib.Algebra.Module.ZLattice.Basic",
+    "Mathlib.Analysis.InnerProductSpace.Dual",
+    "Mathlib.Analysis.RCLike.Extend",
+    "Mathlib.MeasureTheory.Group.GeometryOfNumbers",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part105Square"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part108Menu": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part047RelativeLemmas",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part106Obstruction"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part109Close": [
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Topology.Algebra.InfiniteSum.Real",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part065Convex",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part081Upgrade",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part094Admissible",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part106Obstruction"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part110FocusResult": [
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part005LogPrice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part020Restrictions",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part108Menu"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part111MarkedResult": [
+    "Mathlib.Analysis.SpecialFunctions.Exp",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part019Defs",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part046NFLaws",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part079StackBoundApply",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part110FocusResult"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part112TailResult": [
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part001Infinity",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part003Factor",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part031Geometry",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part032Budget",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part044HermiteLeakage",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part045Movement",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part063RestoreDecoder",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part065Convex",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part110FocusResult"
+  ],
+  "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part113FiniteObstruction": [
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Complex.IsIntegral",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part052BoundCore",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part015Lattice",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part021Kirsz",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part036MesoSpec",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part051DiskRouting",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part055SeparatorTree",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part057PatchFinish",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part058Crossing",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part072SocketCharge",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part073SeparatorConstruction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part079StackBoundApply",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part082Final",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part083Crossing",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part086Amplification",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part087Descent",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part088SoupCalculus",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part089GrammarStep",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part096PhaseA",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part097PhaseBRows",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part098SeparatorNumeric",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part100Reduction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part102Existence",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part103HostSimulate",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part105Square",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part106Obstruction",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part107Transference",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part108Menu",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part109Close",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part110FocusResult",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part111MarkedResult",
+    "Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part112TailResult"
+  ],
+  "Conjectures.MathEncyclopedia.BuchiSquareUniform.GlobalFieldHelpers": [
+    "Mathlib",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Admissibility",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_Determinant",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_TangentMetric",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Fields_Kaehler"
+  ],
+  "Conjectures.Oeis.A214560GoalMain": [
+    "Mathlib",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaConstantJetEncoding.Transcendence_Arith_AlgHeight_Int",
+    "Conjectures.EmberEdisonNumberTheory.OaiHigherAbcRelativeJacobianTransfer.Geometry_Ultrafield_BoundedHeight",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaValuativeDomination.Geometry_LogDifferential_Isometry",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_InvariantTheory_TensorCertificate",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Slope_TensorSlopeBound",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianFromRationalCase.Vojta_Geometry_Foliation_SlopeTransfer",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaRelativeJacobianAndSharpHigherAbc.Compatible_Vojta_Geometry_Slope_TangentSlopeBound",
+    "Conjectures.MathEncyclopedia.BuchiSquareUniform.GlobalFieldHelpers",
+    "Conjectures.EmberEdisonNumberTheory.OaiVojtaArithmeticLimitJacobian"
+  ]
+}

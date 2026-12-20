@@ -1,0 +1,23 @@
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_IntegerCriterion
+import Conjectures.Goldbach.OaiDec12B01AbcVariantsLtConstantMul.Part113FiniteObstruction
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaLongWittJets.Geometry_JetCounting_LongJets
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_ImplicitCoordinates
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaRationalChartCertificates.Geometry_WittTransition_RationalChart
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_ObstructionBound
+import Conjectures.EmberEdisonNumberTheory.OaiVojtaIntegerJacobianBound.Geometry_Jacobian_AmbientBound
+
+/-
+SPDX-License-Identifier: Apache-2.0
+Adapted from OpenAI/math 0a7d702ba75db81ba09de7600adeefcd637588c1.
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+-/
+
+namespace OAI.NumberTheory.Vojta.Geometry.Jacobian
+
+ 
+theorem integerJacobianBound : IntegerJacobianBound :=
+  have twist : RationalCertificate :=
+    rationalCertificate implicitWittTransition Count.long_jets
+  Ambient.bound twist (JetObstruction.arithmeticObstruction OAI.NumberTheory.ABC.finite_obstruction)
+
+end OAI.NumberTheory.Vojta.Geometry.Jacobian
