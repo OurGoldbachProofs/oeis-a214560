@@ -1,5 +1,18 @@
 # Source and verification record
 
+## Reproduce
+
+Use Python 3.10 or later, Git and [elan](https://github.com/leanprover/elan) from the repository root. The first command needs only Python. The second uses the pinned Lean toolchain. The last two fetch the locked dependencies and check the proof.
+
+```sh
+python3 audit.py
+python3 audit.py --headers
+lake exe cache get
+python3 audit.py --lean
+```
+
+`lake build` targets all archived modules by default. [Audit.lean](Audit.lean) restates the result independently and prints five axiom reports. The script rejects dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+
 ## Original result
 
 | Item | Record |
